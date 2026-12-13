@@ -4,10 +4,10 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node init && vite",
-    "build": "node init && vite build",
+    "dev": "vite",
+    "build": "vite build",
     "preview": "vite preview",
-    "start": "node init && nodemon server.js",
+    "start": "nodemon server.js",
     "serve": "npm run build && npm start"
   },
   "dependencies": {
